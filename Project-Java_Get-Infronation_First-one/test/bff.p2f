@@ -1,0 +1,18 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<?p2f version='1.0.0'?>
+<p2f version='1.0.0'>
+  <ius size='2'>
+    <iu id='org.eclipse.e4.core.tools.feature.feature.group' name='Eclipse e4 Tools' version='4.8.0.v20180512-1132'>
+      <repositories size='2'>
+        <repository location='http://download.eclipse.org/eclipse/updates/4.8'/>
+        <repository location='http://download.eclipse.org/releases/photon'/>
+      </repositories>
+    </iu>
+    <iu id='org.eclipse.sdk.ide' name='Eclipse SDK' version='4.8.0.I20180611-0500'>
+      <repositories size='2'>
+        <repository location='http://download.eclipse.org/eclipse/updates/4.8'/>
+        <repository location='http://download.eclipse.org/releases/photon'/>
+      </repositories>
+    </iu>
+  </ius>
+</p2f>
